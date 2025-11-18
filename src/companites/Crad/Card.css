@@ -1,0 +1,54 @@
+.card {
+  width: 330px;
+  padding: 20px;
+  border-radius: 20px;
+  background: #e6e6e6;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.card h1 {
+  font-size: 18px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+
+/* Button */
+.card button {
+  width: 90%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #dcdcdc;
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECTS */
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card button:hover {
+  background-color: #c5c5c5;
+  transform: scale(1.05);
+}

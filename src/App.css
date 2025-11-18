@@ -1,0 +1,16 @@
+.bg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding-left: 77px;
+}
+body {
+  background: linear-gradient(154.48deg, #2a5af7 4.61%, #ab229b 78.86%);
+  max-width: 1512px;
+}
+h2 {
+  font-weight: 700;
+  font-size: 64px;
+  color: #fff;
+  padding-left: 77px;
+}
